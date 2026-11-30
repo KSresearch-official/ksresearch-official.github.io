@@ -1,0 +1,530 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+<meta http-equiv="Pragma" content="no-cache" />
+<meta http-equiv="Expires" content="0" />
+<style type="text/css">
+@import url(https://fonts.googleapis.com/css?family=Muli:300);
+@import url(https://fonts.googleapis.com/css?family=Marcellus+SC);
+@import url('https://fonts.googleapis.com/css?family=Actor|Antic|DM+Sans|Hind+Guntur|Mallanna|Mandali|Montserrat+Alternates|Mukta+Vaani|Muli|NTR|Questrial|Quicksand|Raleway|Red+Hat+Display&display=swap');
+h1 {
+    font-family: 'Marcellus SC', serif;
+    font-weight: 100;
+    color: #000000;
+    font-size: 18px;
+}
+h2 {
+    font-family: 'Red Hat Display', serif;
+    font-weight: 100;
+    color: #666666;
+    font-size: 22px;
+}
+h3 {
+    font-family: 'Red Hat Display', sans-serif;
+    font-weight: 100;
+    color: #666666;
+    font-size: 20px;
+}
+h4 {
+    font-family: 'Red Hat Display', sans-serif;
+    font-weight: 100;
+    color: #666666;
+    font-size: 16px;
+}	
+	
+p {
+    font-family: 'Marcellus SC', sans-serif;
+    font-weight: 100;
+    color: #666666;
+    font-size: 16px;
+}
+pp {
+	font-family: 'Red Hat Display', sans-serif;
+	font-weight: 100;
+	color: #666666;
+	font-size: 16px;
+	text-align: left;
+}	
+p2 {
+    font-family: 'Red Hat Display', sans-serif;
+    font-weight: 100;
+    color: #666666;
+    font-size: 16px;
+    text-align: left;
+}
+#title1 {
+    position: absolute;
+    width: 100%;
+    height: 60px;
+    z-index: 1;
+    top: 50px;
+}
+#menu {
+    position: absolute;
+    width: 100%;
+    height: 30px;
+    z-index: 1;
+    top: 180px;
+}
+#title2 {
+    position: absolute;
+    width: 100%;
+    height: 60px;
+    z-index: 1;
+    top: 140px;
+}
+#paragraph {
+    position: absolute;
+    width: 100%;
+    z-index: 1;
+    top: 240px;
+    text-align: center;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #FFFFFF;
+}
+.cha {
+    font-family: 'Marcellus SC', serif;
+    width: 800px;
+    padding: 0px;
+    margin: auto;
+    margin-top: 250px;
+    background: #ffffff;
+}
+section {
+    display: none;
+    padding: 10px 0 0;
+    border-top: 1px solid #ddd;
+}
+/*라디오버튼 숨김*/
+input {
+    display: none;
+}
+label {
+    display: inline-block;
+    margin: 0 0 -1px;
+    padding: 15px 7.1%;
+    font-size: 18px;
+    text-align: center;
+    color: #666666;
+    border: 1px solid transparent;
+}
+label:hover {
+    color: #666666;
+    cursor: pointer;
+}
+/*input 클릭시, label 스타일*/
+input:checked + label {
+    color: #666666;
+    border: 2px solid #666666;
+    border-top: 2px solid #666666;
+    border-bottom: 1px solid #ffffff;
+}
+#tab1:checked ~ #content1, #tab2:checked ~ #content2, #tab3:checked ~ #content3 {
+    display: block;
+}
+img.center {
+    display: block;
+}
+a {
+    color: #333333;
+}
+a:visited {
+    color: #333333;
+}
+a:hover {
+    color: #AA0000;
+}
+a:active {
+    color: #AA0000;
+}
+a:link {
+    text-decoration: none;
+}
+a:visited {
+    text-decoration: none;
+}
+</style>
+<title>KS Research</title>
+<link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+</head>
+<body>
+<div id="title1">
+<table width="800" height="75" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td valign="top" width="60" align="left">
+      <img src="/logo_ks.png" height="100" alt="" style="display:block;">
+    </td>
+
+    <td valign="bottom" width="300" align="right">
+      <div style="display:flex; justify-content:flex-end; align-items:center; gap:18px;">
+        <a href="https://www.instagram.com/ksresearch_official/?next=%2F" target="_blank">
+          <img src="insta1.png" height="50" style="display:block;">
+        </a>
+
+        <a href="https://www.yonsei.ac.kr/sc/index.do" target="_blank">
+          <img src="logo3.png" height="50" style="display:block;">
+        </a>
+
+        <a href="https://www.nrf.re.kr/index" target="_blank">
+          <img src="logo66.png" height="50" style="display:block;">
+        </a>
+
+        <a href="https://www.msit.go.kr/index.do" target="_blank">
+          <img src="logo55.png" height="50" style="display:block;">
+        </a>
+      </div>
+    </td>
+  </tr>
+</table>
+</div>
+<div id="menu">
+  <table width="800" height="30" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td align="left" width="65" valign="top"><h1> <a href="/index.html"> Home </a> </h1></td>
+      <td align="left" width="89" valign="top"><h1> <a href="/research.html"> Research </a> </h1></td>
+      <td align="left" width="92" valign="top"><h1> <a href="/members.html">Director</a> </h1></td>
+	  <td align="left" width="93" valign="top"><h1> <a href="/members.html">Members</a> </h1></td>	
+      <td align="left" width="80" valign="top"><h1> <a href="/alumni.html"> Alumni </a> </h1></td>
+      <td align="left" width="121" valign="top"><h1> <a href="/publications.html"> Publications </a> </h1></td>
+      <td align="left" width="123" valign="top"><h1> <u href="/"> Environments</u> </h1></td>
+	<td  align="right" width="84" valign="top"><h1> <a href="/activities.html"> Activities </a> </h1></td>
+     <td width="1"></h1><td width="2"></td>
+    </tr>
+  </table>
+</div>
+	
+<div class="cha" align="center" style= >
+  <input id="tab1" type="radio" name="tabs" checked>
+  <label for="tab1">Experimental room</label>
+  <input id="tab2" type="radio" name="tabs"  >
+  <label for="tab2">&nbsp;&nbsp;Control room&nbsp;&nbsp;</label>
+  <input id="tab3" type="radio" name="tabs">
+  <label for="tab3">&nbsp;&nbsp;&nbsp;&nbsp;Workspace&nbsp;&nbsp;&nbsp;&nbsp;</label>
+	
+  <section id="content1">
+	  <br>
+	  
+	  
+	  
+<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr align="left">
+      <td>This is our experimental room at Advanced Science Hall 121.</td>
+    </tr>
+  </table>   
+	  
+	<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/er1.png" width="800"/><br></td>
+    </tr>
+  </table>  
+	 <br> 
+	 <br> 
+	<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/er2.png" width="800"/><br></td>
+    </tr>
+  </table>   
+	  <br>
+	  
+	  <hr width="800">
+	  <br>	  
+	  
+	  
+		<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr align="left">
+      <td>Our first in-house ARPES named ‘ARPES<sub>1</sub>’ is being constructed, December, 2022</td>
+    </tr>
+  </table>   
+	  
+	<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/arpes1.png" width="800"/><br></td>
+    </tr>
+  </table>  
+	 <br>
+	  <hr width="800">
+	  <br>
+
+	  
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr align="left">
+      <td>Installation of the mu-metal shield chamber, April, 2023</td>
+    </tr>
+  </table>     
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/arpes3.png" width="800"/><br></td>
+    </tr>
+  </table><br><br>
+	  
+	  
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/arpes2.png" width="800"/><br></td>
+    </tr>
+  </table>  
+	 <br>
+	  <hr width="800">
+	  <br>
+	  
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr align="left">
+      <td>Installation of the analyzer, May, 2023</td>
+    </tr>
+  </table>     
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/arpes4.png" width="800"/><br></td>
+    </tr>
+  </table><br><br>	  
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/arpes5.png" width="800"/><br></td>
+    </tr>
+  </table>  
+	 <br>
+	  <hr width="800">
+	  <br>	  
+	
+	  
+<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr align="left">
+      <td>The first light is on, May, 2023</td>
+    </tr>
+  </table>     
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/arpes6.png" width="800"/><br></td>
+    </tr>
+  </table><br><br>  
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/arpes7.png" width="800"/><br></td>
+    </tr>
+  </table>  
+	 <br>
+	  <hr width="800">
+	  <br>	  	  
+	  
+<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr align="left">
+      <td>Perfect cabling by MS, YR, and others (great job!)</td>
+    </tr>
+  </table>     
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/arpes9.png" width="800"/><br></td>
+    </tr>
+  </table><br><br>	  
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/arpes8.png" width="800"/><br></td>
+    </tr>
+  </table>  
+	 <br>
+	  <hr width="800">
+	  <br>	  	  
+	  
+	  
+<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr align="left">
+      <td>Installation of the manipulator, August, 2023 </td>
+    </tr>
+  </table>     
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/arpes10.png" width="800"/><br></td>
+    </tr>
+  </table><br><br>	  
+	  
+	<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr align="left">
+      <td>The first data taken by ARPES1, October, 2023 </td>
+    </tr>
+  </table>     
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/Firstdata.png" width="800"/><br></td>
+    </tr>
+  </table><br><br>
+	    <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src=sample1.JPG width="800"/><br></td>
+    </tr>
+  </table><br>	
+	  
+	  <hr width="800">
+	  <br>	  	  
+	  
+	  
+<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr align="left">
+      <td>Installation of the closed-cycle cryostat, November, 2024 </td>
+    </tr>
+  </table>     
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="room5.jpg" width="800"/><br></td>
+    </tr>
+  </table><br><br>
+	
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="stinger2.JPG" width="800"/><br></td>
+    </tr>
+  </table><br><br>
+	  
+	  
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/stinger1.JPG" width="800"/><br></td>
+    </tr>
+  </table>
+	   <br>
+  <br>
+  <br>
+  <br>
+  <hr width="800">
+	
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+  <td width="250" align="leftr">	   
+   <pp> Designed by Soobin Park © 2026 KS Research<br>
+   </pp></td></table>
+
+	 	  
+	  
+  </section>
+  <section id="content2">
+  <br>
+	<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr align="left">
+      <td>This is our beautiful (soundproof) control room at Advanced Science Hall 122.</td>
+    </tr>
+  </table>   
+	  
+	<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/cr1.png" width="800"/><br></td>
+    </tr>
+  </table>  
+	 <br> 
+	 <br> 
+	<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/cr2.png" width="800"/><br></td>
+    </tr>
+  </table>    
+    <br>
+    <br>
+    
+  	<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/room3.png" width="800"/><br></td>
+    </tr>
+  </table>    
+    <br>
+    <br>
+	 
+	 <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/room4.jpg" width="800"/><br></td>
+    </tr>
+  </table>  
+  <br>
+  <br>
+  <br>
+  <br>
+  <hr width="800">
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+  <td width="250" align="leftr">	   
+   <pp> Designed by Soobin Park © 2026 KS Research<br>
+   </pp></td></table>	  
+    <br>
+    <br>
+	  
+
+	</section>
+  <section id="content3">
+  <br>
+	<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr align="left">
+      <td>This is our beautiful workspace at Science Hall 320.</td>
+    </tr>
+  </table>   
+	  
+	<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/wr1.png" width="800"/><br></td>
+    </tr>
+  </table>  
+	 <br> 
+		 <br>   
+	<table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="/wr2.png" width="800"/><br></td>
+    </tr>
+  </table> 
+	   <br>
+  <br>
+  <br>
+  <br>
+  <hr width="800">
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+  <td width="250" align="leftr">	   
+   <pp> Designed by Soobin Park © 2026 KS Research<br>
+   </pp></td></table>
+	 <br> 
+    <br>
+    
+  </section>
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+	
+	
+
+	
+</body>
+</html>

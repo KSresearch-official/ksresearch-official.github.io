@@ -1,0 +1,535 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+<meta http-equiv="Pragma" content="no-cache" />
+<meta http-equiv="Expires" content="0" />
+<style type="text/css">
+@import url(https://fonts.googleapis.com/css?family=Muli:300);
+@import url(https://fonts.googleapis.com/css?family=Marcellus+SC);
+@import url('https://fonts.googleapis.com/css?family=Actor|Antic|DM+Sans|Hind+Guntur|Mallanna|Mandali|Montserrat+Alternates|Mukta+Vaani|Muli|NTR|Questrial|Quicksand|Raleway|Red+Hat+Display&display=swap');
+h1 {
+	font-family: 'Marcellus SC', serif;
+	font-weight: 100;
+	color: #000000;
+	font-size: 18px;
+}
+h2 {
+	font-family: 'Red Hat Display', serif;
+	font-weight: 100;
+	color: #666666;
+	font-size: 22px;
+}
+h3 {
+	font-family: 'Red Hat Display', sans-serif;
+	font-weight: 100;
+	color: #666666;
+	font-size: 20px;
+}
+p {
+	font-family: 'Red Hat Display', sans-serif;
+	font-weight: 100;
+	color: #666666;
+	font-size: 16px;
+	text-align: left;
+}
+p2 {
+	font-family: 'Red Hat Display', sans-serif;
+	font-weight: 100;
+	color: #666666;
+	font-size: 16px;
+	text-align: left;
+}
+#title1 {
+	position: absolute;
+	width: 100%;
+	height: 60px;
+	z-index: 1;
+	top: 50px;
+}
+#menu {
+	position: absolute;
+	width: 100%;
+	height: 30px;
+	z-index: 1;
+	top: 180px;
+}
+#title2 {
+	position: absolute;
+	width: 100%;
+	height: 60px;
+	z-index: 1;
+	top: 240px;
+}
+#paragraph {
+	position: absolute;
+	width: 100%;
+	z-index: 1;
+	top: 240px;
+	text-align: center;
+}
+body {
+	font-family: 'Roboto', sans-serif;
+	background: #FFFFFF;
+}
+img.center {
+	display: block;
+}
+.cha {
+    font-family: 'Marcellus SC', serif;
+    width: 800px;
+    padding: 0px;
+    margin: auto;
+    margin-top: 250px;
+    background: #ffffff;
+	
+}
+section {
+    display: none;
+    padding: 10px 0 0;
+    border-top: 1px solid #ddd;
+}
+/*라디오버튼 숨김*/
+input {
+    display: none;
+}
+label {
+    display: inline-block;
+    margin: 0 0 -1px;
+    padding: 15px 11.7%;
+    font-size: 18px;
+    text-align: center;
+    color: #666666;
+    border: 1px solid transparent;
+}
+label:hover {
+    color: #666666;
+    cursor: pointer;
+}
+/*input 클릭시, label 스타일*/
+input:checked + label {
+    color: #666666;
+    border: 2px solid #666666;
+    border-top: 2px solid #666666;
+    border-bottom: 1px solid #ffffff;
+}
+
+#tab1:checked ~ #content1, #tab2:checked ~ #content2 {
+    display: block;
+}	
+a {
+    color: #333333;
+}
+a:visited {
+    color: #333333;
+}
+a:hover {
+    color: #AA0000;
+}
+a:active {
+    color: #AA0000;
+}
+a:link {
+    text-decoration: none;
+}
+a:visited {
+    text-decoration: none;
+}
+	
+	
+.my_img {    
+filter: brightness(1);
+transition: 5s;
+} 
+.my_img2 {    
+filter: brightness(1);
+} 
+.my_img:hover {    
+filter: brightness(0.5);
+}
+.my_img2:hover {    
+filter: brightness(0.5);
+}
+
+.my_img3 {
+	filter: grayscale(0);
+	transition: .2s ease-in-out;
+	
+}
+	
+
+.my_img3:hover{	
+	outline: solid 15px white;
+	outline-offset: -15px ;
+	transition: .2s ease-in;
+	filter: grayscale(1);
+}
+
+
+.my_img4 {
+	filter: grayscale(0);
+	transition: .3s ease-in-out;
+}	
+.my_img4:hover{	
+	filter: grayscale(0.5);	
+}	
+
+	
+.container {
+  width:800px;
+  height:550px;
+  perspective:500px;
+  transform-style: preserve-3d;
+}
+
+.slide {
+  transition:0.5s;
+  width:400px;
+  box-shadow:0 10px 50px gray;
+  height:550px;
+  background:white;
+  border:1px solid rgba(0,0,0,0.1);
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%)
+}
+
+.slide:nth-of-type(1),.slide:nth-of-type(2){  
+  transform:translate(calc(-25%*5),-30%) translateZ(-50px);
+}
+.slide:nth-of-type(3){
+  transform:translate(calc(-25%*3.5),-30%) translateZ(50px);
+}
+.slide:nth-of-type(4){
+   transform:translate(calc(-25%*2),-30%) translateZ(180px) ;
+}
+.slide:nth-of-type(5){
+    transform:translate(calc(-25%*0.5),-30%) translateZ(50px) ;
+}
+.slide:nth-of-type(6),.slide:nth-of-type(7){
+  transform:translate(calc(-25%*-1),-30%) translateZ(-50px) ;
+}
+
+  
+/*버튼 */
+.buttons {
+  width: 800px;
+  height: 500px;
+  z-index:3;
+  
+  left:50%;
+  top:4000px;
+	}
+	
+	
+.next {
+  width: 100px;
+  height: 50px;
+  z-index:3;
+	
+  font-family: 'Marcellus SC', serif;
+  font-size: 20px;	
+  
+  left:50%;
+  top:2500px;
+  
+  background-color: white;
+  border-color: black;
+  border-radius: 10px;
+  border: 2px solid;	
+  color: black;
+  outline: 0;	
+}	
+
+.prev {
+  width: 100px;
+  height: 50px;
+  z-index:3;
+	
+  font-family: 'Marcellus SC', serif;
+  font-size: 20px;	
+  
+  left:50%;
+  top:2500px;
+  
+  background-color: white;
+  border: 2px solid;
+  border-color: black;
+  border-radius: 10px;
+  color: black;
+  outline: none;
+	
+}	
+	
+</style>
+	
+
+	
+	
+<title>KS Research</title>
+<link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+	
+<style>.cha{width:min(800px,calc(100% - 32px));color:#555;font-family:'Red Hat Display',sans-serif;}
+.cha *{box-sizing:border-box;}
+.cha>label{width:49%;padding:17px 8px;font-family:'Marcellus SC',serif;font-size:18px;border:0!important;background:none;}
+.cha>input:checked+label{color:#333;border-bottom:2px solid #555!important;}
+.cha>input{display:block;position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;}
+.cha>input:focus-visible+label{outline:2px solid #999;outline-offset:-4px;}
+.cha section{padding:26px 0 0;border-top:1px solid #e5e5e5;}
+.pub-stage{position:relative;height:480px;overflow:hidden;perspective:1200px;touch-action:pan-y;}
+.pub-slide{position:absolute;left:50%;top:24px;width:310px;max-width:62%;transform:translateX(calc(-50% + var(--offset)*170px)) scale(var(--scale));opacity:var(--opacity);z-index:var(--layer);transform-origin:50% 48%;transition:transform .5s ease,opacity .5s ease;box-shadow:0 15px 35px #0002;border:1px solid #eee;background:#fff;border-radius:6px;overflow:hidden;}
+.pub-slide img{display:block;width:100%;height:395px;object-fit:contain;background:#fff;}
+.pub-controls{display:flex;align-items:center;justify-content:center;gap:22px;}
+.pub-controls button{width:36px;height:36px;border:1px solid #e4e4e4;border-radius:50%;background:#f6f6f6;color:#555;font-size:20px;cursor:pointer;transition:background .2s;}
+.pub-controls button:hover{background:#e9e9e9;}
+.pub-position{font-size:12px;color:#888;font-variant-numeric:tabular-nums;}
+.pub-caption{text-align:center;max-width:600px;margin:22px auto 36px;min-height:86px;}
+.pub-caption h2{font:500 19px/1.45 'Red Hat Display',sans-serif;color:#444;margin:0 0 9px;}
+.pub-caption p{text-align:center;font-size:14px;line-height:1.5;margin:0;color:#888;}
+.pub-tools{display:flex;gap:12px;}
+.pub-tools input{display:block;min-width:0;flex:1;}
+.pub-tools input,.pub-tools select{font:14px 'Red Hat Display',sans-serif;border:1px solid #ddd;border-radius:6px;background:#fafafa;color:#555;padding:12px 14px;}
+.pub-tools select{max-width:130px;}
+.pub-count{font-size:12px;margin:12px 0 26px;color:#999;}
+.pub-year{display:grid;grid-template-columns:76px minmax(0,1fr);gap:26px;margin-bottom:30px;}
+.pub-year>h2{font:500 23px/1.3 'Red Hat Display',sans-serif;margin:17px 0 0;color:#888;}
+.pub-entry{padding:18px 0 21px;border-top:1px solid #e6e6e6;}
+.pub-entry h3{font:600 17px/1.5 'Red Hat Display',sans-serif;margin:0 0 8px;color:#444;}
+.pub-entry h3 a{color:inherit;}
+.pub-entry a:hover{text-decoration:underline;text-underline-offset:3px;color:#333;}
+.pub-authors{font-size:14px;line-height:1.65;color:#888;margin:0 0 8px;}
+.pub-journal{font-size:14px;line-height:1.5;margin:0;color:#555;}
+.pub-journal a{font-weight:600;color:#555;}
+.pub-journal span{margin-left:5px;color:#999;}
+.pub-media{margin-top:12px;font-size:12px;color:#888;}
+.pub-media summary{cursor:pointer;width:fit-content;}
+.pub-media summary span{font-size:10px;border-radius:9px;background:#f0f0f0;padding:2px 6px;margin-left:5px;}
+.pub-media>div{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;line-height:1.6;}
+.pub-media a{color:#777;}
+.pub-empty{padding:35px 0;color:#888;text-align:center;font-size:14px;}
+.pub-years [hidden],.pub-empty[hidden]{display:none!important;}
+.pub-footer{max-width:800px;margin:35px auto 0;padding:20px 0 30px;border-top:1px solid #eee;font:12px 'Red Hat Display',sans-serif;color:#999;}
+.cha :focus-visible{outline:2px solid #999;outline-offset:4px;}
+@media(max-width:600px){.pub-stage{height:370px;}.pub-slide{width:240px;transform:translateX(calc(-50% + var(--offset)*105px)) scale(var(--scale));}.pub-slide img{height:305px;}.pub-year{grid-template-columns:1fr;gap:10px;}.pub-year>h2{font-size:21px;}.pub-caption h2{font-size:17px;}.pub-footer{margin-left:16px;margin-right:16px;}.pub-tools{gap:8px;}.pub-tools input{width:100px;}.pub-tools input,.pub-tools select{padding:11px 9px;font-size:13px;}}
+@media(prefers-reduced-motion:reduce){.pub-slide,.pub-controls button{transition:none;}}
+</style><style>
+.pub-stage{height:555px;perspective:1400px;}
+.pub-slide{top:30px;width:360px;max-width:64%;border-radius:2px;box-shadow:0 12px 28px #00000018;transform:translateX(calc(-50% + var(--offset)*225px)) translateZ(calc(var(--depth)*1px)) rotateY(calc(var(--turn)*1deg)) scale(var(--scale));}
+.pub-slide img{height:475px;}
+.pub-caption{margin:18px auto 26px;min-height:72px;max-width:570px;}
+.pub-caption h2{font-size:17px;line-height:1.5;}
+.pub-caption p{font-size:13px;}
+.pub-controls{gap:18px;}
+@media(max-width:600px){.pub-stage{height:410px;}.pub-slide{width:250px;max-width:70%;top:22px;transform:translateX(calc(-50% + var(--offset)*140px)) rotateY(calc(var(--turn)*1deg)) scale(var(--scale));}.pub-slide img{height:345px;}.pub-caption h2{font-size:16px;}}
+</style><style>
+#content2{text-align:left;}
+#content2 .pub-year{grid-template-columns:66px minmax(0,1fr);gap:22px;margin-bottom:14px;}
+#content2 .pub-year>h2{text-align:left;color:#555;font-size:24px;font-weight:600;}
+#content2 .pub-entry{text-align:left;padding:18px 0 20px;}
+#content2 .pub-entry h3{text-align:left;font-size:18px;font-weight:600;line-height:1.5;margin:0 0 9px;color:#303030;}
+#content2 .pub-authors{text-align:left;font-size:15px;line-height:1.65;color:#666;margin:0 0 9px;}
+#content2 .pub-journal{text-align:left;font-size:15px;line-height:1.5;color:#444;}
+#content2 .pub-journal a{color:#444;font-weight:600;}
+#content2 .pub-media{text-align:left;font-size:13px;color:#666;margin-top:11px;}
+#content2 .pub-media summary{text-align:left;margin:0;}
+#content2 .pub-count{color:#777;font-size:13px;margin-bottom:18px;}
+body:has(#tab1:checked)>.pub-footer{display:none;}
+@media(max-width:600px){#content2 .pub-year{grid-template-columns:1fr;gap:8px;}#content2 .pub-entry h3{font-size:17px;}#content2 .pub-authors,#content2 .pub-journal{font-size:14px;}}
+</style><style>
+#content2 .pub-entry h3,#content2 .pub-entry h3 a{color:#c80000;}
+#content2 .pub-entry h3 a:hover{color:#990018;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;}
+#content2 .pub-authors{color:#707070;}
+#content2 .pub-journal a{color:#444;}
+#content2 .pub-year>h2{color:#666;font-variant-numeric:tabular-nums;}
+#content2 .pub-media summary{color:#777;}
+#content2 .pub-media summary:hover{color:#444;}
+</style><style>
+#content2 .pub-journal .pub-open{display:inline-block;vertical-align:middle;margin-left:9px;padding:3px 8px;border:1px solid #e5e5e5;border-radius:4px;background:#fafafa;color:#777;font-size:11px;font-weight:400;line-height:1.4;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s;}
+#content2 .pub-journal .pub-open:hover{background:#eee;color:#333;border-color:#d5d5d5;}
+#content2 .pub-media summary{display:flex;align-items:center;gap:6px;list-style:none;}
+#content2 .pub-media summary::-webkit-details-marker{display:none;}
+#content2 .pub-media summary::before{content:'+';display:inline-block;width:12px;text-align:center;font-size:15px;line-height:1;}
+#content2 .pub-media[open] summary::before{content:'−';}
+</style><style>
+.cha>label{border:0!important;border-bottom:2px solid transparent!important;outline:none;box-shadow:none;}
+.cha>input:checked+label{border:0!important;border-bottom:2px solid #666!important;}
+.cha>input:focus-visible+label{outline:2px solid #aaa;outline-offset:-6px;}
+#content2 .pub-year{margin-bottom:26px;}
+#content2 .pub-year>h2{font-size:21px;font-weight:600;color:#555;margin-top:19px;}
+#content2 .pub-entry{border-top-color:#efefef;}
+#content2 .pub-year .pub-entry:first-child{border-top-color:#dcdcdc;}
+#content2 .pub-journal{display:flex;align-items:baseline;justify-content:space-between;gap:12px;}
+#content2 .pub-journal>a:first-child{min-width:0;}
+#content2 .pub-journal .pub-open{flex:none;margin-left:auto;padding:4px 9px;font-size:11px;border-color:#e4e4e4;background:#fafafa;}
+@media(max-width:600px){#content2 .pub-year>h2{font-size:20px;margin-top:10px;}#content2 .pub-journal{gap:8px;}#content2 .pub-journal .pub-open{padding:4px 7px;}}
+</style></head>
+<body>
+
+	
+	
+	
+	
+	
+	<div id="title1">
+<table width="800" height="75" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td valign="top" width="60" align="left">
+      <img src="/logo_ks.png" height="100" alt="" style="display:block;">
+    </td>
+
+    <td valign="bottom" width="300" align="right">
+      <div style="display:flex; justify-content:flex-end; align-items:center; gap:18px;">
+        <a href="https://www.instagram.com/ksresearch_official/?next=%2F" target="_blank">
+          <img src="insta1.png" height="50" style="display:block;">
+        </a>
+
+        <a href="https://www.yonsei.ac.kr/sc/index.do" target="_blank">
+          <img src="logo3.png" height="50" style="display:block;">
+        </a>
+
+        <a href="https://www.nrf.re.kr/index" target="_blank">
+          <img src="logo66.png" height="50" style="display:block;">
+        </a>
+
+        <a href="https://www.msit.go.kr/index.do" target="_blank">
+          <img src="logo55.png" height="50" style="display:block;">
+        </a>
+      </div>
+    </td>
+  </tr>
+</table>
+</div>
+<div id="menu">
+  <table width="800" height="30" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tr>
+      <td align="left" width="65" valign="top"><h1> <a href="/index.html"> Home </a> </h1></td>
+      <td align="left" width="89" valign="top"><h1> <a href="/research.html"> Research </a> </h1></td>
+      <td align="left" width="92" valign="top"><h1> <a href="/members.html">Director</a> </h1></td>
+	  <td align="left" width="93" valign="top"><h1> <a href="/members.html">Members</a> </h1></td>	
+      <td align="left" width="80" valign="top"><h1> <a href="/alumni.html"> Alumni </a> </h1></td>
+      <td align="left" width="121" valign="top"><h1> <u href="/"> Publications</u> </h1></td>
+      <td align="left" width="123" valign="top"><h1> <a href="/environments.html"> Environments </a> </h1></td>
+	<td  align="right" width="84" valign="top"><h1> <a href="/activities.html"> Activities </a> </h1></td>
+     <td width="1"></h1><td width="2"></td>
+    </tr>
+  </table></div>
+	
+	
+	
+	
+	
+	
+	
+	
+<div class="cha" align="center" style=>
+  <input id="tab1" type="radio" name="tabs"checked >
+  <label for="tab1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Representative&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+  <input id="tab2" type="radio" name="tabs">
+  <label for="tab2"&nbsp;>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Complete list&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>	
+
+	
+<section id="content1">
+
+  <br>
+  <div class="container">
+	  	  
+  <div class="slide"> <a href="https://www.nature.com/articles/s41563-019-0590-2" target="_blank"><img src="paper4.png" width="400"></a></div>
+	  
+  <div class="slide"><a href="https://www.nature.com/articles/s41563-018-0092-7" target="_blank"><img src="paper5.png" width="400"></a></div>
+	  
+  <div class="slide"><a href="https://www.science.org/doi/10.1126/science.aaa6486" target="_blank"><img src="paper6.png" width="400"></a></div>
+ <div class="slide"> <a href="https://www.science.org/doi/10.1126/science.ado6049" target="_blank"><img src="paper77.png" width="400"></a></div>	  
+  <div class="slide"><a href="https://www.nature.com/articles/s41586-024-08045-0" target="_blank"><img src="paper1.png" width="400"></a></div>
+	  
+  <div class="slide"><a href="https://www.nature.com/articles/s41567-024-02586-x" target="_blank"><img src="paper2.png" width="398"></a></div>
+  
+  <div class="slide"><a href="https://www.nature.com/articles/s41586-021-03683-0" target="_blank"><img src="paper3.png" width="400"></a></div>	
+	
+	</div>
+ 	
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br>
+<div class="buttons">	 
+<button class="next">
+  Prev
+</button>&nbsp;&nbsp;&nbsp;&nbsp;
+  <button class="prev">
+   Next
+  </button>
+  <br>
+  <br>
+  <br>
+  <br>
+  <hr width="800">
+  <table width="800" border="0" align="center" cellpadding="0" cellspacing="0">
+  <td width="250" align="center">	   
+   <p> Designed by Soobin Park © 2026 KS Research<br>
+	  </p></td></table>
+<script>
+const container = document.querySelector(".container");
+const prev = document.querySelector(".prev")
+const next = document.querySelector(".next")
+
+prev.addEventListener('click',()=>{
+  const slides = document.querySelectorAll(".slide")
+  
+  container.append(slides[0])
+})
+
+next.addEventListener("click",()=>{
+  const slides = document.querySelectorAll(".slide")
+  
+  container.prepend(slides[slides.length-1])
+})	
+</script>	
+</div>
+	
+	
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>	
+	
+	
+</section>
+
+	
+	
+	
+	
+	
+	
+	
+	
+<section id="content2"><div class="pub-tools"><input id="pub-search" type="search" placeholder="Search title, author or journal" aria-label="Search publications"><select id="pub-year" aria-label="Filter by year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option><option>2017</option><option>2016</option><option>2015</option><option>2014</option><option>2013</option><option>2011</option><option>2010</option><option>2009</option><option>2008</option><option>2007</option></select></div><p class="pub-count" role="status"></p><div class="pub-years"><div class="pub-year" data-year="2026"><h2>2026</h2><div><article class="pub-entry">
+<h3><a href="https://www.nature.com/ncomms/" target="_blank" rel="noopener noreferrer">Multivalley polarons at the onset of a Lifshitz transition in doped WS₂</a></h3>
+<p class="pub-authors">Yoonseok Oh†, Changmo Kang†, Min Chul Choi†, Jaewoo Choi, Sung Won Jung, Timur K. Kim, Cephise Cacho, Makoto Hashimoto, Donghui Lu, Patrick S. Kirchmann, Jonathan A. Sobota, Zhi-Xun Shen, Young Woo Choi*, and Keun Su Kim*</p>
+<p class="pub-journal"><a href="https://www.nature.com/ncomms/" target="_blank" rel="noopener noreferrer">Accepted in Nature Communications</a> <a class="pub-open" href="https://www.nature.com/ncomms/" target="_blank" rel="noopener noreferrer">View journal</a></p>
+</article><article class="pub-entry"><h3><a href="https://www.nature.com/articles/s42254-026-00930-z/" target="_blank" rel="noopener noreferrer">Experimental measurements of the quantum metric</a></h3><p class="pub-authors">Changmin Jin, Soobin Park, Yaejong Jeung, Yoonah Chung, and Keun Su Kim*</p><p class="pub-journal"><a href="https://www.nature.com/articles/s42254-026-00930-z/" target="_blank" rel="noopener noreferrer">Nature Reviews Physics 8, 192-194 (2026)</a> <a class="pub-open" href="https://www.nature.com/articles/s42254-026-00930-z/" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2025"><h2>2025</h2><div><article class="pub-entry"><h3><a href="https://www.science.org/doi/10.1126/science.ado6049" target="_blank" rel="noopener noreferrer">Direct measurement of the quantum metric tensor in solids</a></h3><p class="pub-authors">Sunje Kim†, Yoonah Chung†, Yuting Qian†, Soobin Park, Chris Jozwiak, Eli Rotenberg, Aaron Bostwick, Keun Su Kim*, and Bohm-jung Yang*</p><p class="pub-journal"><a href="https://www.science.org/doi/10.1126/science.ado6049" target="_blank" rel="noopener noreferrer">Science 388, 1050-1054 (2025)</a> <a class="pub-open" href="https://www.science.org/doi/10.1126/science.ado6049" target="_blank" rel="noopener noreferrer">View paper</a></p><details class="pub-media"><summary>Media coverage <span>16</span></summary><div><a href="https://news.kbs.co.kr/news/pc/view/view.do?ncd=8272772&amp;ref=A" target="_blank" rel="noopener noreferrer">KBS</a><a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008130030&amp;plink=ORI&amp;cooper=NAVER" target="_blank" rel="noopener noreferrer">SBS</a><a href="https://www.chosun.com/economy/science/2025/06/06/J657Z3UPIVDWXBJNE6XEL4XHYA/" target="_blank" rel="noopener noreferrer">Chosunilbo</a><a href="https://www.joongang.co.kr/article/25341760" target="_blank" rel="noopener noreferrer">Jungangilbo</a><a href="https://www.donga.com/news/People/article/all/20250606/131755221/2" target="_blank" rel="noopener noreferrer">Dongailbo</a><a href="https://www.mk.co.kr/news/it/11335902" target="_blank" rel="noopener noreferrer">Maeil Business</a><a href="https://www.sedaily.com/NewsView/2GTYVO7O0Q" target="_blank" rel="noopener noreferrer">Seoul Economy</a><a href="https://www.hankyung.com/article/2025060580771" target="_blank" rel="noopener noreferrer">Hankyung</a><a href="https://www.hankookilbo.com/News/Read/A2025060514210002216?did=NA" target="_blank" rel="noopener noreferrer">Hankookilbo</a><a href="https://www.kmib.co.kr/article/view.asp?arcid=1749112013" target="_blank" rel="noopener noreferrer">Kookminilbo</a><a href="https://www.dongascience.com/news.php?idx=72094" target="_blank" rel="noopener noreferrer">DongaScience</a><a href="https://www.etnews.com/20250605000151" target="_blank" rel="noopener noreferrer">ETnews</a><a href="https://www.hellodd.com/news/articleView.html?idxno=108152" target="_blank" rel="noopener noreferrer">HelloDD</a><a href="https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003137679&amp;CMPT_CD=P0010&amp;utm_source=naver&amp;utm_medium=newsearch&amp;utm_campaign=naver_news" target="_blank" rel="noopener noreferrer">Ohmynews</a><a href="https://www.newsis.com/view/NISX20250605_0003203373" target="_blank" rel="noopener noreferrer">Newsis</a><a href="https://www.news1.kr/it-science/general-it/5805733" target="_blank" rel="noopener noreferrer">News1</a></div></details></article></div></div><div class="pub-year" data-year="2024"><h2>2024</h2><div><article class="pub-entry"><h3><a href="https://www.nature.com/articles/s41586-024-08045-0" target="_blank" rel="noopener noreferrer">Electronic rotons and Wigner crystallites in a two-dimensional dipole liquid</a></h3><p class="pub-authors">Soobin Park, Minjae Huh, Chris Jozwiak, Eli Rotenberg, Aaron Bostwick, and Keun Su Kim*</p><p class="pub-journal"><a href="https://www.nature.com/articles/s41586-024-08045-0" target="_blank" rel="noopener noreferrer">Nature 634, 813-817 (2024)</a> <a class="pub-open" href="https://www.nature.com/articles/s41586-024-08045-0" target="_blank" rel="noopener noreferrer">View paper</a></p><details class="pub-media"><summary>Media coverage <span>11</span></summary><div><a href="https://news.kbs.co.kr/news/pc/view/view.do?ncd=8083717&amp;ref=A" target="_blank" rel="noopener noreferrer">KBS</a><a href="https://imnews.imbc.com/news/2024/econo/article/6647266_36452.html" target="_blank" rel="noopener noreferrer">MBC</a><a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1007836933&amp;plink=ORI&amp;cooper=NAVER#openPrintPopup%0A%09%09" target="_blank" rel="noopener noreferrer">SBS</a><a href="https://biz.chosun.com/science-chosun/science/2024/10/17/CCCH5PWLQ5AJ7FGXBNCB2YQIHI/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz" target="_blank" rel="noopener noreferrer">ChosunBiz</a><a href="https://www.donga.com/news/People/article/all/20241017/130234114/2" target="_blank" rel="noopener noreferrer">Dongailbo</a><a href="https://www.kmib.co.kr/article/view.asp?arcid=1729065675&amp;code=11151100&amp;cp=nv" target="_blank" rel="noopener noreferrer">Kukminilbo</a><a href="https://www.imaeil.com/page/view/2024101616262285366" target="_blank" rel="noopener noreferrer">Maeil Shinmun</a><a href="https://www.sedaily.com/NewsView/2DFLQ3X54G" target="_blank" rel="noopener noreferrer">Seoul Economic Daily</a><a href="https://www.news1.kr/it-science/general-science/5570658" target="_blank" rel="noopener noreferrer">News1</a><a href="https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003071092&amp;CMPT_CD=P0010&amp;utm_source=naver&amp;utm_medium=newsearch&amp;utm_campaign=naver_news" target="_blank" rel="noopener noreferrer">Ohmynews</a><a href="https://www.dongascience.com/news.php?idx=67958" target="_blank" rel="noopener noreferrer">Dongascience</a></div></details></article><article class="pub-entry"><h3><a href="https://www.nature.com/articles/s41567-024-02586-x" target="_blank" rel="noopener noreferrer">Dark states of electrons in a quantum system with two pairs of sublattices</a></h3><p class="pub-authors">Yoonah Chung†, Minsu Kim†, Yeryn Kim†, Seyeong Cha, Joon Woo Park, Jeehong Park, Yeonjin Yi, Dongjoon Song, Jung Hyun Ryu, Kimoon Lee, Timur K. Kim, Cephise Cacho, Jonathan Denlinger, Chris Jozwiak, Eli Rotenberg, Aaron Bostwick, and Keun Su Kim*</p><p class="pub-journal"><a href="https://www.nature.com/articles/s41567-024-02586-x" target="_blank" rel="noopener noreferrer">Nature Physics 20, 1582-1588 (2024)</a> <a class="pub-open" href="https://www.nature.com/articles/s41567-024-02586-x" target="_blank" rel="noopener noreferrer">View paper</a></p><details class="pub-media"><summary>Media coverage <span>14</span></summary><div><a href="https://www.nature.com/articles/s41567-024-02607-9" target="_blank" rel="noopener noreferrer">Research Briefing</a><a href="https://www.newscientist.com/article/2444360-discovery-of-dark-electrons-could-explain-how-superconductors-work/" target="_blank" rel="noopener noreferrer">New Scientist</a><a href="https://phys.org/news/2024-08-uncovers-condensed-dark-states-quantum.html#google_vignette" target="_blank" rel="noopener noreferrer">Phys.org</a><a href="https://www.yahoo.com/news/scientists-found-dark-electrons-secret-141100823.html" target="_blank" rel="noopener noreferrer">Yahoo!</a><a href="https://www.msn.com/en-ca/news/technology/scientists-found-dark-electrons-a-secret-quantum-state-hidden-in-solid-matter/ar-AA1pjCbr" target="_blank" rel="noopener noreferrer">MSN</a><a href="https://imnews.imbc.com/news/2024/econo/article/6622290_36452.html" target="_blank" rel="noopener noreferrer">MBC</a><a href="https://www.chosun.com/economy/science/2024/07/29/6AMFSZWFJRCKVJEVO3CQSWKPEE/?utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=naver-news" target="_blank" rel="noopener noreferrer">Chosunilbo</a><a href="https://www.donga.com/news/People/article/all/20240730/126192934/2" target="_blank" rel="noopener noreferrer">Dongailbo</a><a href="https://www.hankookilbo.com/News/Read/A2024072914380005912?did=NA" target="_blank" rel="noopener noreferrer">Hankookilbo</a><a href="https://www.khan.co.kr/science/science-general/article/202407291800001" target="_blank" rel="noopener noreferrer">Kyunghyang</a><a href="https://n.news.naver.com/article/005/0001714396" target="_blank" rel="noopener noreferrer">kukminilbo</a><a href="https://www.yna.co.kr/view/AKR20240729111700017?input=1195m" target="_blank" rel="noopener noreferrer">Yonhapnews</a><a href="https://www.mk.co.kr/news/it/11079756" target="_blank" rel="noopener noreferrer">Maeilbusiness</a><a href="https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003049734&amp;CMPT_CD=P0010&amp;utm_source=naver&amp;utm_medium=newsearch&amp;utm_campaign=naver_news%0A%09%09%09%09%20" target="_blank" rel="noopener noreferrer">Ohmynews</a></div></details></article><article class="pub-entry"><h3><a href="https://link.aps.org/doi/10.1103/PhysRevB.109.155146" target="_blank" rel="noopener noreferrer">Double Dirac nodal lines enforced by multiple nonsymmorphic symmetries</a></h3><p class="pub-authors">Gijeong An†, Yoonseok Hwang†, Yunjae Kim†, Changmo Kang, Yoonah Chung, Minsu Kim, Seyeong Cha, Changmin Jin, Yeryn Kim, Suklyun Hong*, Bohm-Jung Yang*, and Keun Su Kim*</p><p class="pub-journal"><a href="https://link.aps.org/doi/10.1103/PhysRevB.109.155146" target="_blank" rel="noopener noreferrer">Phys. Rev. B 109, 155146 (2024)</a> <a class="pub-open" href="https://link.aps.org/doi/10.1103/PhysRevB.109.155146" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2023"><h2>2023</h2><div><article class="pub-entry"><h3><a href="https://www.nature.com/articles/s41467-023-37740-1" target="_blank" rel="noopener noreferrer">Order-disorder phase transition driven by interlayer sliding in lead iodides</a></h3><p class="pub-authors">Seyeong Cha†, Giyeok Lee†, Sol Lee, Sae Hee Ryu, Yeongsup Sohn, Gijeong An, Changmo Kang, Minsu Kim, Kwanpyo Kim, Aloysius Soon*,and Keun Su Kim*</p><p class="pub-journal"><a href="https://www.nature.com/articles/s41467-023-37740-1" target="_blank" rel="noopener noreferrer">Nature Communications 14, 1981 (2023)</a> <a class="pub-open" href="https://www.nature.com/articles/s41467-023-37740-1" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2022"><h2>2022</h2><div><article class="pub-entry"><h3><a href="https://www.nature.com/articles/s41467-022-34845-x" target="_blank" rel="noopener noreferrer">Quantum transport evidence of isolatees topological nodal-line fermions</a></h3><p class="pub-authors">Hoil Kim, Jong Mok Ok, Seyeong Cha, Bo Gyu Jang, Chang Il Kwon, Yoshimitsu Kohama, Koichi Kindo, Won Joon Cho, Eun Sang Choi, Youn Jung Jo, Woun Kang, Ji Hoon Shim , Keun Su Kiim, and Jun Sung Kim</p><p class="pub-journal"><a href="https://www.nature.com/articles/s41467-022-34845-x" target="_blank" rel="noopener noreferrer">Nature Communications 13, 7188 (2022)</a> <a class="pub-open" href="https://www.nature.com/articles/s41467-022-34845-x" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="https://pubs.acs.org/doi/10.1021/acs.nanolett.1c04125?ref=pdf" target="_blank" rel="noopener noreferrer">Three-Terminal Ovonic Threshold Switch (3T-OTS) with Tunable Threshold Voltage for Versatile Artificial Sensory Neurons</a></h3><p class="pub-authors">Hyejin Lee, Seong Won Cho, Seon Jeong Kim, Jaesang Lee, Keun Su Kim, Inho Kim, Jong-Keuk Park, Joon Young Kwak, Jaewook Kim, Jongkil Park, YeonJoo Jeong, Gyu Weon Hwang, Kyeong-Seok Lee, Daniele Ielmini, and Suyoun Lee*</p><p class="pub-journal"><a href="https://pubs.acs.org/doi/10.1021/acs.nanolett.1c04125?ref=pdf" target="_blank" rel="noopener noreferrer">Nano Letters 22, 733-739 (2022)</a> <a class="pub-open" href="https://pubs.acs.org/doi/10.1021/acs.nanolett.1c04125?ref=pdf" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2021"><h2>2021</h2><div><article class="pub-entry"><h3><a href="https://www.nature.com/articles/s41586-021-03683-0" target="_blank" rel="noopener noreferrer">Pseudogap in a crystalline insulator doped by disordered metals</a></h3><p class="pub-authors">Sae Hee Ryu†, Minjae Huh†, Do Yun Park†, Chris Jozwiak, Eli Rotenberg, Aaron Bostwick, and Keun Su Kim*.</p><p class="pub-journal"><a href="https://www.nature.com/articles/s41586-021-03683-0" target="_blank" rel="noopener noreferrer">Nature 596, 68-73 (2021)</a> <a class="pub-open" href="https://www.nature.com/articles/s41586-021-03683-0" target="_blank" rel="noopener noreferrer">View paper</a></p><details class="pub-media"><summary>Media coverage <span>8</span></summary><div><a href="https://imnews.imbc.com/news/2021/econo/article/6291398_34887.html" target="_blank" rel="noopener noreferrer">MBC</a><a href="]%20https://www.hani.co.kr/arti/science/science_general/1006505.html" target="_blank" rel="noopener noreferrer">Hankyoreh</a><a href="https://www.hankookilbo.com/News/Read/A2021080415340002884?did=NA%0A" target="_blank" rel="noopener noreferrer">Hankookilbo</a><a href="https://www.yna.co.kr/view/AKR20240729111700017?input=1195m" target="_blank" rel="noopener noreferrer">Yonhapnews</a><a href="https://www.ytn.co.kr/_ln/0105_202108050041257038" target="_blank" rel="noopener noreferrer">YTN</a><a href="https://www.hankyung.com/it/article/2021080422271" target="_blank" rel="noopener noreferrer">HanKyung</a><a href="https://www.newsis.com/view/?id=NISX20210804_0001537787&amp;cID=10401&amp;pID=10400" target="_blank" rel="noopener noreferrer">Newsis</a><a href="https://https://www.news1.kr/it-science/general-science/4393578" target="_blank" rel="noopener noreferrer">News1</a></div></details></article><article class="pub-entry"><h3><a href="https://link.springer.com/article/10.1007/s40042-020-00055-1" target="_blank" rel="noopener noreferrer">Electronic band structure of Bi-intercalate layers in graphene and SiC(0001)</a></h3><p class="pub-authors">Yeongsup Sohn, Sung Won Jung, Fabian Göhler, Woo Jong Shin, Seyeong Cha, Thomas Seyller, and Keun Su Kim*.</p><p class="pub-journal"><a href="https://link.springer.com/article/10.1007/s40042-020-00055-1" target="_blank" rel="noopener noreferrer">Journal of the Korean Physical Society 78, 157-163 (2021)</a> <a class="pub-open" href="https://link.springer.com/article/10.1007/s40042-020-00055-1" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="https://link.springer.com/article/10.1007/s40042-020-00010-0" target="_blank" rel="noopener noreferrer">Graphene p-n junction formed on SiC(0001) by Au intercalation</a></h3><p class="pub-authors">Yeongsup Sohn, Woo Jong Shin, Sae Hee Ryu, Minjae Huh, Seyeong Cha, and Keun Su Kim*.</p><p class="pub-journal"><a href="https://link.springer.com/article/10.1007/s40042-020-00010-0" target="_blank" rel="noopener noreferrer">Journal of the Korean Physical Society 78, 40-44 (2021)</a> <a class="pub-open" href="https://link.springer.com/article/10.1007/s40042-020-00010-0" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2020"><h2>2020</h2><div><article class="pub-entry"><h3><a href="https://www.nature.com/articles/s41563-019-0590-2" target="_blank" rel="noopener noreferrer">Black phosphorus as a bipolar pseudospin semiconductor.</a></h3><p class="pub-authors">Sung Won Jung†, Sae Hee Ryu†, Woo Jong Shin†, Yeongsup Sohn, Minjae Huh, Roland J. Koch, Chris Jozwiak, Eli Rotenberg, Aaron Bostwick, and Keun Su Kim*.</p><p class="pub-journal"><a href="https://www.nature.com/articles/s41563-019-0590-2" target="_blank" rel="noopener noreferrer">Nature Materials 19, 277–281 (2020)</a> <a class="pub-open" href="https://www.nature.com/articles/s41563-019-0590-2" target="_blank" rel="noopener noreferrer">View paper</a></p><details class="pub-media"><summary>Media coverage <span>1</span></summary><div><a href="https://www.nature.com/articles/s41563-020-0614-y" target="_blank" rel="noopener noreferrer">Nature Materials</a></div></details></article><article class="pub-entry"><h3><a href="https://www.sciencedirect.com/science/article/pii/S1567173920300109" target="_blank" rel="noopener noreferrer">Electron-phonon coupling in the ordered phase of Rb on monolayer graphene.</a></h3><p class="pub-authors">Woo Jong Shin, Sung Won Jung, Yeongsup Sohn, Sae Hee Ryu, Minjae Huh, and Keun Su Kim*.</p><p class="pub-journal"><a href="https://www.sciencedirect.com/science/article/pii/S1567173920300109" target="_blank" rel="noopener noreferrer">Current Applied Physics 20, 4 (2020)</a> <a class="pub-open" href="https://www.sciencedirect.com/science/article/pii/S1567173920300109" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="https://link.springer.com/article/10.3938/jkps.76.44" target="_blank" rel="noopener noreferrer">Renormalization of Dirac cones by correlation effects in heavily-doped graphene.</a></h3><p class="pub-authors">Woo Jong Shin, Yeongsup Sohn, Sae Hee Ryu, Minjae Huh, Sung Won Jung, and Keun Su Kim*.</p><p class="pub-journal"><a href="https://link.springer.com/article/10.3938/jkps.76.44" target="_blank" rel="noopener noreferrer">Journal of the Korean Physical Society 76, 44-48 (2020)</a> <a class="pub-open" href="https://link.springer.com/article/10.3938/jkps.76.44" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2019"><h2>2019</h2><div><article class="pub-entry"><h3><a href="https://www.sciencedirect.com/science/article/pii/S0169433219331575" target="_blank" rel="noopener noreferrer">Tracing the initial state of surface oxidation in black phosphorus.</a></h3><p class="pub-authors">Kyoung Hun Oh, Sung Won Jung, and Keun Su Kim*.</p><p class="pub-journal"><a href="https://www.sciencedirect.com/science/article/pii/S0169433219331575" target="_blank" rel="noopener noreferrer">Applied Surface Science 504, 144341 (2019)</a> <a class="pub-open" href="https://www.sciencedirect.com/science/article/pii/S0169433219331575" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="https://pubs.acs.org/doi/10.1021/acsnano.8b07012" target="_blank" rel="noopener noreferrer">Closing the surface bandgap in thin Bi2Se3/Graphene heterostructures.</a></h3><p class="pub-authors">Jimin Chae, Seoung-Hun Kang, Sang Han Park, Hanbum Park, Kwangsik Jeong, Tae Hyeon Kim, Seok-Bo Hong, Keun Su Kim, Young-Kyun Kwon, Jeong Won Kim, and Mann-Ho Cho*.</p><p class="pub-journal"><a href="https://pubs.acs.org/doi/10.1021/acsnano.8b07012" target="_blank" rel="noopener noreferrer">ACS Nano 13, 4, 3931−3939 (2019)</a> <a class="pub-open" href="https://pubs.acs.org/doi/10.1021/acsnano.8b07012" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2018"><h2>2018</h2><div><article class="pub-entry"><h3><a href="https://www.nature.com/articles/s41563-018-0092-7" target="_blank" rel="noopener noreferrer">Holstein polaron in a valley-degenerate two-dimensional semiconductor.</a></h3><p class="pub-authors">Mingu Kang, Sung Won Jung, Woo-Jong Shin, Yeongsup Sohn, Sae Hee Ryu, Timur Kim, Moritz Hoesch, and Keun Su Kim*.</p><p class="pub-journal"><a href="https://www.nature.com/articles/s41563-018-0092-7" target="_blank" rel="noopener noreferrer">Nature Materials 17, 676-680 (2018)</a> <a class="pub-open" href="https://www.nature.com/articles/s41563-018-0092-7" target="_blank" rel="noopener noreferrer">View paper</a></p><details class="pub-media"><summary>Media coverage <span>1</span></summary><div><a href="https://www.nature.com/articles/s41563-018-0131-4" target="_blank" rel="noopener noreferrer">Nature Materials</a></div></details></article></div></div><div class="pub-year" data-year="2017"><h2>2017</h2><div><article class="pub-entry"><h3><a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.119.226801" target="_blank" rel="noopener noreferrer">Two-Dimensional Dirac Fermions Protected by Space-Time Inversion Symmetry in Black Phosphorus.</a></h3><p class="pub-authors">Jimin Kim, Seung Su Baik, Sung Won Jung, Yeongsup Sohn, Sae Hee Ryu, Hyoung Joon Choi, Bohm-Jung Yang, and Keun Su Kim*.</p><p class="pub-journal"><a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.119.226801" target="_blank" rel="noopener noreferrer">Physical Review Letters 119, 226801 (2017)</a> <a class="pub-open" href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.119.226801" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.96.161116" target="_blank" rel="noopener noreferrer">Quasiparticles and charge transfer at the two surfaces of the honeycomb iridate Na2IrO3.</a></h3><p class="pub-authors">L. Moreschini*, I. Lo Vecchio, N. P. Breznay, S. Moser, S. Ulstrup, R. Koch, J. Wirjo, C. Jozwiak, K. S. Kim, E. Rotenberg, A. Bostwick, J. G. Analytis, and A. Lanzara.</p><p class="pub-journal"><a href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.96.161116" target="_blank" rel="noopener noreferrer">Physical Review B 96, 161116 (2017)</a> <a class="pub-open" href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.96.161116" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://pubs.acs.org/doi/abs/10.1021/acs.nanolett.6b04775" target="_blank" rel="noopener noreferrer">Universal Mechanism of Band-Gap Engineering in Transition-Metal Dichalcogenides.</a></h3><p class="pub-authors">Mingu Kang, Beomyoung Kim, Sae Hee Ryu, Sung Won Jung, Jimin Kim, Luca Moreschini, Chris Jozwiak, Eli Rotenberg, Aaron Bostwick, and Keun Su Kim*.</p><p class="pub-journal"><a href="http://pubs.acs.org/doi/abs/10.1021/acs.nanolett.6b04775" target="_blank" rel="noopener noreferrer">Nano Letters 17, 1610−1615 (2017)</a> <a class="pub-open" href="http://pubs.acs.org/doi/abs/10.1021/acs.nanolett.6b04775" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2016"><h2>2016</h2><div><article class="pub-entry"><h3><a href="http://www.sciencedirect.com/science/article/pii/S0368204816301980" target="_blank" rel="noopener noreferrer">Electronic band structure of surface-doped black phosphorus.</a></h3><p class="pub-authors">Jimin Kim, Minjae Huh, Sung Won Jung, Sae Hee Ryu, Yeongsup Sohn, and Keun Su Kim*.</p><p class="pub-journal"><a href="http://www.sciencedirect.com/science/article/pii/S0368204816301980" target="_blank" rel="noopener noreferrer">Journal of Electron Spectroscopy and Related Phenomena 219, 86−91 (2016)</a> <a class="pub-open" href="http://www.sciencedirect.com/science/article/pii/S0368204816301980" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://journals.aps.org/prb/abstract/10.1103/PhysRevB.94.081101" target="_blank" rel="noopener noreferrer">Nature and topology of the low-energy states in ZrTe5.</a></h3><p class="pub-authors">L. Moreschini*, J. C. Johannsen, H. Berger, J. Denlinger, C. Jozwiack, E. Rotenberg, K. S. Kim, A. Bostwick, and M. Grioni.</p><p class="pub-journal"><a href="http://journals.aps.org/prb/abstract/10.1103/PhysRevB.94.081101" target="_blank" rel="noopener noreferrer">Physical Review B 94, 081101 (2016)</a> <a class="pub-open" href="http://journals.aps.org/prb/abstract/10.1103/PhysRevB.94.081101" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://pubs.acs.org/doi/abs/10.1021/acs.jpclett.6b01039" target="_blank" rel="noopener noreferrer">Band-tail transport of CuSCN: Origin of hole extraction enhancement in organic photovoltaics.</a></h3><p class="pub-authors">Minju Kim, Soohyung Park, Junkyeong Jeong, Dongguen Shin, Jimin Kim, Sae Hee Ryu, Keun Su Kim, Hyunbok Lee*, and Yeonjin Yi*.</p><p class="pub-journal"><a href="http://pubs.acs.org/doi/abs/10.1021/acs.jpclett.6b01039" target="_blank" rel="noopener noreferrer">The Journal of Physical Chemistry Letters 7, 2856 (2016)</a> <a class="pub-open" href="http://pubs.acs.org/doi/abs/10.1021/acs.jpclett.6b01039" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.116.186802" target="_blank" rel="noopener noreferrer">Sublattice interference as the origin of σ band kinks in graphene.</a></h3><p class="pub-authors">Sung Won Jung, Woo Jong Shin, Jimin Kim, Luca Moreschini, Han Woong Yeom, Eli Rotenberg, Aaron Bostwick, and Keun Su Kim*.</p><p class="pub-journal"><a href="http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.116.186802" target="_blank" rel="noopener noreferrer">Physical Review Letters 116, 186802 (2016)</a> <a class="pub-open" href="http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.116.186802" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://www.nature.com/nmat/journal/vaop/ncurrent/full/nmat4488.html" target="_blank" rel="noopener noreferrer">A novel quasi-one-dimensional topological insulator in bismuth iodide β-Bi4I4.</a></h3><p class="pub-authors">Gabriel Autes†, Anna Isaeva†, Luca Moreschini†, Jens C. Johansen†, Andrea Pisoni, Ryo Mori, Wentao Zhang, Taisia G. Filatova, Alexey N. Kuznetsov, Laszlo Forro, Wouter Van den Broek, Yeongkwan Kim, Keun Su Kim, Alessandra Lanzara, Jonathan D. Denlinger, Eli Rotenberg, Aaron Bostwick, Marco Grioni, and Oleg V. Yazyev*.</p><p class="pub-journal"><a href="http://www.nature.com/nmat/journal/vaop/ncurrent/full/nmat4488.html" target="_blank" rel="noopener noreferrer">Nature Materials 15, 154−158 (2016)</a> <a class="pub-open" href="http://www.nature.com/nmat/journal/vaop/ncurrent/full/nmat4488.html" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2015"><h2>2015</h2><div><article class="pub-entry"><h3><a href="http://journals.aps.org/prb/abstract/10.1103/PhysRevB.92.224516" target="_blank" rel="noopener noreferrer">Interlayer-state-driven superconductivity in CaC6 studied by angle-resolved photoemission spectroscopy.</a></h3><p class="pub-authors">Wonshik Kyung, Yeongkwan Kim, Garam Han, Choonshik Leem, Chul Kim, Yoonyoung Koh, Beomyoung Kim, Youngwook Kim, Jun Sung Kim, Keun Su Kim, Eli Rotenberg, Jonathan D. Denlinger, and Changyoung Kim.</p><p class="pub-journal"><a href="http://journals.aps.org/prb/abstract/10.1103/PhysRevB.92.224516" target="_blank" rel="noopener noreferrer">Physical Review B 92, 224516 (2015)</a> <a class="pub-open" href="http://journals.aps.org/prb/abstract/10.1103/PhysRevB.92.224516" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://pubs.acs.org/doi/abs/10.1021/acs.nanolett.5b04106" target="_blank" rel="noopener noreferrer">Emergence of two-dimensional massless Dirac fermions, chiral pseudo-spins, and Berry&#x27;s phase in potassium doped few-layer black phosphorus.</a></h3><p class="pub-authors">Seung Su Baik, Keun Su Kim, Yeonjin Yi, and Hyoung Joon Choi*.</p><p class="pub-journal"><a href="http://pubs.acs.org/doi/abs/10.1021/acs.nanolett.5b04106" target="_blank" rel="noopener noreferrer">Nano Letters 15, 7788−7793 (2015)</a> <a class="pub-open" href="http://pubs.acs.org/doi/abs/10.1021/acs.nanolett.5b04106" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="https://www.science.org/lookup/doi/10.1126/science.aaa6486" target="_blank" rel="noopener noreferrer">Observation of tunable band gap and anisotropic Dirac semimetal state in black phosphorus.</a></h3><p class="pub-authors">Jimin Kim, Seung Su Baik, Sae Hee Ryu, Yeongsup Sohn, Soohyung Park, Byeong-Gyu Park, Jonathan Denlinger, Yeonjin Yi, Hyoung Joon Choi, and Keun Su Kim*.</p><p class="pub-journal"><a href="https://www.science.org/lookup/doi/10.1126/science.aaa6486" target="_blank" rel="noopener noreferrer">Science 349, 723−726 (2015)</a> <a class="pub-open" href="https://www.science.org/lookup/doi/10.1126/science.aaa6486" target="_blank" rel="noopener noreferrer">View paper</a></p><details class="pub-media"><summary>Media coverage <span>11</span></summary><div><a href="http://www.nature.com/nnano/reshigh/2015/0915/full/nnano.2015.212.html" target="_blank" rel="noopener noreferrer">Nature Nanotechnology</a><a href="http://www.materialstoday.com/electronic-properties/news/tuning-black-phosphorus-for-improved-conductivity/" target="_blank" rel="noopener noreferrer">Materials today</a><a href="http://www.eurekalert.org/pub_releases/2015-08/ifbs-bp081315.php" target="_blank" rel="noopener noreferrer">EurekAlert</a><a href="http://phys.org/news/2015-08-black-phosphorus-surges-graphene.html" target="_blank" rel="noopener noreferrer">Phys.org</a><a href="http://www.nanowerk.com/nanotechnology-news/newsid=41055.php" target="_blank" rel="noopener noreferrer">nanowerk</a><a href="http://www.sciencedaily.com/releases/2015/08/150813142552.htm?utm_source=feedburner&amp;utm_medium=feed&amp;ut" target="_blank" rel="noopener noreferrer">Science Daily</a><a href="http://www.yonhapnews.co.kr/bulletin/2015/08/13/0200000000AKR20150813178700017.HTML?input=1195m" target="_blank" rel="noopener noreferrer">Yonhapnews</a><a href="http://news.kbs.co.kr/news/view.do?ncd=3129935&amp;ref=A" target="_blank" rel="noopener noreferrer">KBS</a><a href="http://news.donga.com/3/all/20150814/73044638/1" target="_blank" rel="noopener noreferrer">DongA</a><a href="http://www.dongascience.com/news/view/7833" target="_blank" rel="noopener noreferrer">Dongascience</a><a href="http://news.kmib.co.kr/article/view.asp?arcid=0009748239&amp;code=61151611&amp;cp=nv" target="_blank" rel="noopener noreferrer">Kukminilbo</a></div></details></article><article class="pub-entry"><h3><a href="http://www.sciencedirect.com/science/article/pii/S0368204814002382" target="_blank" rel="noopener noreferrer">Bulk and surface band structure of the new family of semiconductors BiTeX (X=I, Br, Cl).</a></h3><p class="pub-authors">L. Moreschini*, G. Autes, A. Crepaldi, S. Moser, J. C. Johannsen, K. S. Kim, H. Berger, Ph. Bugnon, A. Magrez, J. Denlinger, E. Rotenberg, A. Bostwick, O. V. Yazyev, M. Grioni.</p><p class="pub-journal"><a href="http://www.sciencedirect.com/science/article/pii/S0368204814002382" target="_blank" rel="noopener noreferrer">Journal of Electron Spectroscopy and Related Phenomena 201, 115 (2015)</a> <a class="pub-open" href="http://www.sciencedirect.com/science/article/pii/S0368204814002382" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2014"><h2>2014</h2><div><article class="pub-entry"><h3><a href="http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.113.187001" target="_blank" rel="noopener noreferrer">Angle-Resolved Photoemission Spectroscopy of Tetragonal CuO: Evidence for Intralayer Coupling Between Cupratelike Sublattices.</a></h3><p class="pub-authors">S. Moser, L. Moreschini, H.-Y. Yang, D. Innocenti, F. Fuchs, N. H. Hansen, Y. J. Chang, K. S. Kim, A. L. Walter, A. Bostwick, E. Rotenberg, F. Mila, and M. Grioni.</p><p class="pub-journal"><a href="http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.113.187001" target="_blank" rel="noopener noreferrer">Physical Review Letters 113, 187001 (2014)</a> <a class="pub-open" href="http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.113.187001" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://iopscience.iop.org/1367-2630/16/9/093030" target="_blank" rel="noopener noreferrer">Direct observation of the spin polarization in Au atomic wires on Si(553).</a></h3><p class="pub-authors">H. W. Yeom*, S. W. Jung, J. S. Shin, J. Kim, K. S. Kim, K. Miyamoto, T. Okuda, H. Namatame, A. Kimura and M. Taniguchi.</p><p class="pub-journal"><a href="http://iopscience.iop.org/1367-2630/16/9/093030" target="_blank" rel="noopener noreferrer">New Journal of Physics 16, 093030 (2014)</a> <a class="pub-open" href="http://iopscience.iop.org/1367-2630/16/9/093030" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://journals.aps.org/prb/abstract/10.1103/PhysRevB.89.201114" target="_blank" rel="noopener noreferrer">Bilayer splitting and wave functions symmetry in Sr3Ir2O7.</a></h3><p class="pub-authors">L. Moreschini*, S. Moser, A. Ebrahimi, B. Dalla Piazza, K. S. Kim, S. Boseggia, D. F. McMorrow, H. M. Ronnow, J. Chang, D. Prabhakaran, A. T. Boothroyd, E. Rotenberg, A. Bostwick, and M. Grioni.</p><p class="pub-journal"><a href="http://journals.aps.org/prb/abstract/10.1103/PhysRevB.89.201114" target="_blank" rel="noopener noreferrer">Physical Review B 89, 201114 (2014)</a> <a class="pub-open" href="http://journals.aps.org/prb/abstract/10.1103/PhysRevB.89.201114" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.087602" target="_blank" rel="noopener noreferrer">Consequences of Broken Translational Symmetry in FeSexTe1-x.</a></h3><p class="pub-authors">L. Moreschini*, P. -H. Lin, C. -H. Lin, W. Ku, D. Innocenti, Y. J. Chang, A. L. Walter, K. S. Kim, V. Brouet, K. -W. Yeh, M. -K. Wu, E. Rotenberg, A. Bostwick, and M. Grioni.</p><p class="pub-journal"><a href="http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.087602" target="_blank" rel="noopener noreferrer">Physical Review Letters 112, 087602 (2014)</a> <a class="pub-open" href="http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.087602" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://iopscience.iop.org/1367-2630/16/1/013008" target="_blank" rel="noopener noreferrer">The electronic structure of the high-symmetry perovskite iridate Ba2IrO4.</a></h3><p class="pub-authors">S. Moser*, L. Moreschini, A. Ebrahimi, B. Dalla Piazza, M. Isobe, H. Okabe, J. Akimitsu, V. V. Mazurenko, K. S. Kim, A. Bostwick, E. Rotenberg, J. Changm, H. M. Ronnow and M. Grioni.</p><p class="pub-journal"><a href="http://iopscience.iop.org/1367-2630/16/1/013008" target="_blank" rel="noopener noreferrer">New Journal of Physics 16, 013008 (2014)</a> <a class="pub-open" href="http://iopscience.iop.org/1367-2630/16/1/013008" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2013"><h2>2013</h2><div><article class="pub-entry"><h3><a href="http://www.nature.com/nmat/journal/v12/n10/full/nmat3717.html" target="_blank" rel="noopener noreferrer">Coexisting massive and massless Dirac fermions in symmetry-broken bilayer graphene.</a></h3><p class="pub-authors">Keun Su Kim, Andrew L. Walter, Luca Moreschini, Thomas Seyller, Karsten Horn, Eli Rotenberg, and Aaron Bostwick*</p><p class="pub-journal"><a href="http://www.nature.com/nmat/journal/v12/n10/full/nmat3717.html" target="_blank" rel="noopener noreferrer">Nature Materials 12, 887-892 (2013)</a> <a class="pub-open" href="http://www.nature.com/nmat/journal/v12/n10/full/nmat3717.html" target="_blank" rel="noopener noreferrer">View paper</a></p><details class="pub-media"><summary>Media coverage <span>10</span></summary><div><a href="http://newscenter.lbl.gov/feature-stories/2013/08/12/new-twist-in-the-graphene-story/" target="_blank" rel="noopener noreferrer">LBL news</a><a href="http://www.rdmag.com/news/2013/08/new-twist-graphene-story" target="_blank" rel="noopener noreferrer">R&amp;D news</a><a href="http://graphenetimes.com/2013/07/coexisting-massive-and-massless-dirac-fermions-in-symmetry-broken-bilayer-graphene/" target="_blank" rel="noopener noreferrer">Graphene times</a><a href="http://www.eurekalert.org/pub_releases/2013-08/dbnl-nti081213.php" target="_blank" rel="noopener noreferrer">Eurekalert.org</a><a href="http://www.sciencenewsline.com/articles/2013081223000006.html" target="_blank" rel="noopener noreferrer">Science newsline</a><a href="http://www.materialsviews.com/graphene-conduction-mystery-solved/" target="_blank" rel="noopener noreferrer">Materials views</a><a href="http://phys.org/news/2013-08-tiny-bilayer-graphene-mystery.html" target="_blank" rel="noopener noreferrer">Phys.org</a><a href="http://www.asiae.co.kr/news/view.htm?idxno=2013080708271723894" target="_blank" rel="noopener noreferrer">Asia news</a><a href="http://www.yonhapnews.co.kr/bulletin/2013/08/07/0200000000AKR20130807100100017.HTML?from=search" target="_blank" rel="noopener noreferrer">Yonhap news</a><a href="http://www.sciencetimes.co.kr/article.do?todo=view&amp;atidx=0000071426" target="_blank" rel="noopener noreferrer">Science times</a></div></details></article><article class="pub-entry"><h3><a href="http://prl.aps.org/abstract/PRL/v110/i23/e236401" target="_blank" rel="noopener noreferrer">Electronic Instability in a Zero-Gap Semiconductor: The Charge-Density Wave in (TaSe4)2I.</a></h3><p class="pub-authors">C. Tournier-Colletta*, L. Moreschini, G. Aut`es, S. Moser, A. Crepaldi, H. Berger, A. L. Walter, K. S. Kim, A. Bostwick, P. Monceau, E. Rotenberg, O. V. Yazyev, and M. Grioni</p><p class="pub-journal"><a href="http://prl.aps.org/abstract/PRL/v110/i23/e236401" target="_blank" rel="noopener noreferrer">Physical Review Letters 110, 236401 (2013)</a> <a class="pub-open" href="http://prl.aps.org/abstract/PRL/v110/i23/e236401" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://prl.aps.org/abstract/PRL/v110/i19/e196403" target="_blank" rel="noopener noreferrer">Tunable Polaronic Conduction in Anatase TiO2.</a></h3><p class="pub-authors">S. Moser, L. Moreschini, J. Ja&#x27;cimovi&#x27;c, O. S. Barisi&#x27;c, H. Berger, A. Magrez, Y. J. Chang, K. S. Kim, A. Bostwick, E. Rotenberg, L. Forr&#x27;o, and M. Grioni</p><p class="pub-journal"><a href="http://prl.aps.org/abstract/PRL/v110/i19/e196403" target="_blank" rel="noopener noreferrer">Physical Review Letters 110, 196403 (2013)</a> <a class="pub-open" href="http://prl.aps.org/abstract/PRL/v110/i19/e196403" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://iopscience.iop.org/1367-2630/15/2/023019/" target="_blank" rel="noopener noreferrer">Small scale rotational disorder observed in epitaxial graphene on SiC(0001).</a></h3><p class="pub-authors">Andrew L. Walter*, Aaron Bostwick, Florian Speck, Markus Ostler, Keun Su Kim, Young Jun Chang, Luca Moreschini, Davide Innocenti, Thomas Seyller, Karsten Horn, and Eli Rotenberg</p><p class="pub-journal"><a href="http://iopscience.iop.org/1367-2630/15/2/023019/" target="_blank" rel="noopener noreferrer">New Journal of Physics 15, 023019 (2013)</a> <a class="pub-open" href="http://iopscience.iop.org/1367-2630/15/2/023019/" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://prl.aps.org/abstract/PRL/v110/i3/e036804" target="_blank" rel="noopener noreferrer">Visualizing Atomic-Scale Negative Differential Resistance in Bilayer Graphene.</a></h3><p class="pub-authors">Keun Su Kim, Tae-Hwan Kim, Andrew L. Walter, Thomas Seyller, Han Woong Yeom*, Eli Rotenberg, and Aaron Bostwick*</p><p class="pub-journal"><a href="http://prl.aps.org/abstract/PRL/v110/i3/e036804" target="_blank" rel="noopener noreferrer">Physical Review Letters 110, 036804 (2013)</a> <a class="pub-open" href="http://prl.aps.org/abstract/PRL/v110/i3/e036804" target="_blank" rel="noopener noreferrer">View paper</a></p><details class="pub-media"><summary>Media coverage <span>7</span></summary><div><a href="http://www.etnews.com/news/economy/education/2710090_1491.html" target="_blank" rel="noopener noreferrer">etnews</a><a href="http://www.yonhapnews.co.kr/bulletin/2013/01/22/0200000000AKR20130122076500017.HTML?from=search" target="_blank" rel="noopener noreferrer">Yonhap news</a><a href="http://www.anewsa.com/detail.php?number=442893&amp;thread=09r02" target="_blank" rel="noopener noreferrer">Asia news</a><a href="http://news.mk.co.kr/newsRead.php?year=2013&amp;no=53496" target="_blank" rel="noopener noreferrer">MK news</a><a href="http://news1.kr/articles/980392" target="_blank" rel="noopener noreferrer">News1</a><a href="http://news.unn.net/news/articleView.html?idxno=119454" target="_blank" rel="noopener noreferrer">Daily UNN</a><a href="http://www.sciencetimes.co.kr/article.do?todo=view&amp;atidx=0000067773" target="_blank" rel="noopener noreferrer">Science times</a></div></details></article></div></div><div class="pub-year" data-year="2011"><h2>2011</h2><div><article class="pub-entry"><h3><a href="http://prb.aps.org/abstract/PRB/v84/i19/e195443" target="_blank" rel="noopener noreferrer">Electronic structure of graphene on single-crystal copper substrates.</a></h3><p class="pub-authors">Andrew L. Walter*, Shu Nie, Aaron Bostwick, Keun Su Kim, Luca Moreschini, Young Jun Chang, Davide Innocenti, Karsten Horn, Kevin F. McCarty, and Eli Rotenberg</p><p class="pub-journal"><a href="http://prb.aps.org/abstract/PRB/v84/i19/e195443" target="_blank" rel="noopener noreferrer">Physical Review B 84, 195443 (2011)</a> <a class="pub-open" href="http://prb.aps.org/abstract/PRB/v84/i19/e195443" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://prl.aps.org/abstract/PRL/v107/i13/e136402" target="_blank" rel="noopener noreferrer">Radial Band Structure of Electrons in Liquid Metals.</a></h3><p class="pub-authors">Keun Su Kim and Han Woong Yeom*</p><p class="pub-journal"><a href="http://prl.aps.org/abstract/PRL/v107/i13/e136402" target="_blank" rel="noopener noreferrer">Physical Review Letters 107, 136402 (2011)</a> <a class="pub-open" href="http://prl.aps.org/abstract/PRL/v107/i13/e136402" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2010"><h2>2010</h2><div><article class="pub-entry"><h3><a href="http://prb.aps.org/abstract/PRB/v82/i4/e045423" target="_blank" rel="noopener noreferrer">Conductance transition and interwire ordering of Pb nanowires on Si(557).</a></h3><p class="pub-authors">H. Morikawa, K. S. Kim, H. W. Yeom*, Y. Kitaoka, T. Hirahara, and S. Hasegawa</p><p class="pub-journal"><a href="http://prb.aps.org/abstract/PRB/v82/i4/e045423" target="_blank" rel="noopener noreferrer">Physical Review B 82, 045423 (2010)</a> <a class="pub-open" href="http://prb.aps.org/abstract/PRB/v82/i4/e045423" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://prl.aps.org/abstract/PRL/v104/i24/e246803" target="_blank" rel="noopener noreferrer">Nearly Massless Electrons in the Silicon Interface with a Metal Film.</a></h3><p class="pub-authors">Keun Su Kim, Sung Chul Jung, Myung Ho Kang, and Han Woong Yeom*</p><p class="pub-journal"><a href="http://prl.aps.org/abstract/PRL/v104/i24/e246803" target="_blank" rel="noopener noreferrer">Physical Review Letters 104, 246803 (2010)</a> <a class="pub-open" href="http://prl.aps.org/abstract/PRL/v104/i24/e246803" target="_blank" rel="noopener noreferrer">View paper</a></p><details class="pub-media"><summary>Media coverage <span>8</span></summary><div><a href="http://www.newscientist.com/article/mg20727695.800-silicon-chip-speed-record-broken-on-a-leadcoated-track.html" target="_blank" rel="noopener noreferrer">New scientist</a><a href="http://www.mt.co.kr/view/mtview.php?type=1&amp;no=2010061810204573676&amp;outlink=1" target="_blank" rel="noopener noreferrer">MT</a><a href="http://www.hankyung.com/news/app/newsview.php?aid=2010061715171" target="_blank" rel="noopener noreferrer">Hankyung</a><a href="http://news.mk.co.kr/newsRead.php?year=2010&amp;no=315501" target="_blank" rel="noopener noreferrer">MK</a><a href="http://www.hani.co.kr/arti/science/science_general/426151.html" target="_blank" rel="noopener noreferrer">Hani</a><a href="http://www.dt.co.kr/contents.html?article_no=2010061802011057731006" target="_blank" rel="noopener noreferrer">Digital times</a><a href="http://news.hankooki.com/lpage/society/200511/h2005111706185321950.htm" target="_blank" rel="noopener noreferrer">Hankookilbo</a><a href="http://news.naver.com/main/read.nhn?mode=LSD&amp;mid=sec&amp;sid1=105&amp;oid=001&amp;aid=0003335958" target="_blank" rel="noopener noreferrer">Yonhap news</a></div></details></article></div></div><div class="pub-year" data-year="2009"><h2>2009</h2><div><article class="pub-entry"><h3><a href="http://prb.aps.org/abstract/PRB/v80/i7/e075312" target="_blank" rel="noopener noreferrer">Two-dimensional electron gas formed on the indium-adsorbed Si(111)sqrt(3)xsqrt(3)-Au surface.</a></h3><p class="pub-authors">J. K. Kim, K. S. Kim, J. L. McChesney, E. Rotenberg, H. N. Hwang, C. C. Hwang, and H. W. Yeom*</p><p class="pub-journal"><a href="http://prb.aps.org/abstract/PRB/v80/i7/e075312" target="_blank" rel="noopener noreferrer">Physical Review B 80, 075312 (2009)</a> <a class="pub-open" href="http://prb.aps.org/abstract/PRB/v80/i7/e075312" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://pubs.acs.org/doi/abs/10.1021/nl900052s" target="_blank" rel="noopener noreferrer">Giant Kink in Electron Dispersion of Strongly Coupled Lead Nanowires.</a></h3><p class="pub-authors">Keun Su Kim and Han Woong Yeom*</p><p class="pub-journal"><a href="http://pubs.acs.org/doi/abs/10.1021/nl900052s" target="_blank" rel="noopener noreferrer">Nano Letters 9, 1916 (2009)</a> <a class="pub-open" href="http://pubs.acs.org/doi/abs/10.1021/nl900052s" target="_blank" rel="noopener noreferrer">View paper</a></p><details class="pub-media"><summary>Media coverage <span>1</span></summary><div><a href="http://www.nature.com/am/journal/2009/200906/full/am2009168a.html" target="_blank" rel="noopener noreferrer">Nature Asia Materials</a></div></details></article></div></div><div class="pub-year" data-year="2008"><h2>2008</h2><div><article class="pub-entry"><h3><a href="http://prb.aps.org/abstract/PRB/v78/i19/e195425" target="_blank" rel="noopener noreferrer">High-resolution core-level photoemission study of dense Pb overlayers on Si(111).</a></h3><p class="pub-authors">Won Hoon Choi, Keun Su Kim, and Han Woong Yeom*</p><p class="pub-journal"><a href="http://prb.aps.org/abstract/PRB/v78/i19/e195425" target="_blank" rel="noopener noreferrer">Physical Review B 78, 195425 (2008)</a> <a class="pub-open" href="http://prb.aps.org/abstract/PRB/v78/i19/e195425" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://prb.aps.org/abstract/PRB/v78/i7/e075315" target="_blank" rel="noopener noreferrer">Electronic structure of Au-induced surface phases on Si(110): LEED and angle-resolved photoemission measurements.</a></h3><p class="pub-authors">Se Hun Kang, Keun Su Kim, and Han Woong Yeom*</p><p class="pub-journal"><a href="http://prb.aps.org/abstract/PRB/v78/i7/e075315" target="_blank" rel="noopener noreferrer">Physical Review B 78, 075315 (2008)</a> <a class="pub-open" href="http://prb.aps.org/abstract/PRB/v78/i7/e075315" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div><div class="pub-year" data-year="2007"><h2>2007</h2><div><article class="pub-entry"><h3><a href="http://prl.aps.org/abstract/PRL/v99/i19/e196804" target="_blank" rel="noopener noreferrer">Strong Lateral Electron Coupling of Pb Nanowires on Stepped Si(111): Angle-Resolved Photoemission Studies.</a></h3><p class="pub-authors">Keun Su Kim, Harumo Morikawa, Won Hoon Choi, and Han Woong Yeom*</p><p class="pub-journal"><a href="http://prl.aps.org/abstract/PRL/v99/i19/e196804" target="_blank" rel="noopener noreferrer">Physical Review Letters 99, 196804 (2007)</a> <a class="pub-open" href="http://prl.aps.org/abstract/PRL/v99/i19/e196804" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://prb.aps.org/abstract/PRB/v76/i16/e165406" target="_blank" rel="noopener noreferrer">Scanning tunneling microscopy observation of Pb-induced superstructures on Si(557).</a></h3><p class="pub-authors">Harumo Morikawa, Keun Su Kim, Duk Yong Jung, and Han Woong Yeom*</p><p class="pub-journal"><a href="http://prb.aps.org/abstract/PRB/v76/i16/e165406" target="_blank" rel="noopener noreferrer">Physical Review B 76, 165406 (2007)</a> <a class="pub-open" href="http://prb.aps.org/abstract/PRB/v76/i16/e165406" target="_blank" rel="noopener noreferrer">View paper</a></p></article><article class="pub-entry"><h3><a href="http://prb.aps.org/abstract/PRB/v75/i19/e195324" target="_blank" rel="noopener noreferrer">Photoemission study of the anisotropic phase formation of Pb on Si(557).</a></h3><p class="pub-authors">K. S. Kim, W. H. Choi, and H. W. Yeom*</p><p class="pub-journal"><a href="http://prb.aps.org/abstract/PRB/v75/i19/e195324" target="_blank" rel="noopener noreferrer">Physical Review B 75, 195324 (2007)</a> <a class="pub-open" href="http://prb.aps.org/abstract/PRB/v75/i19/e195324" target="_blank" rel="noopener noreferrer">View paper</a></p></article></div></div></div><p class="pub-empty" hidden>No matching publications. Try another keyword or year.</p></section>
+</div>	
+
+
+
+<footer class="pub-footer">Designed by Soobin Park © 2026 KS Research</footer><script>(()=>{
+const search=document.getElementById('pub-search'),year=document.getElementById('pub-year'),groups=[...document.querySelectorAll('.pub-year')],entries=[...document.querySelectorAll('.pub-entry')];
+const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();entries.forEach(e=>e.dataset.search=normalize(e.textContent));
+function filter(){const terms=normalize(search.value).split(' ').filter(Boolean);let count=0;groups.forEach(g=>{let visible=0;g.querySelectorAll('.pub-entry').forEach(e=>{const match=(!year.value||g.dataset.year===year.value)&&terms.every(t=>e.dataset.search.includes(t));e.hidden=!match;if(match){visible++;count++;}});g.hidden=!visible;});document.querySelector('.pub-count').textContent=count+' of '+entries.length+' publications';document.querySelector('.pub-empty').hidden=count!==0;}
+search.addEventListener('input',filter);year.addEventListener('change',filter);filter();
+})();
+</script></body>
+</html>
